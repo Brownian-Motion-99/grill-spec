@@ -1,0 +1,8 @@
+{
+  "name": "grill-spec",
+  "description": "做新功能之前，用心智模型的六層一題一題拷問你，先答再看推薦，最後寫成規格文件。",
+  "version": "0.1.0",
+  "author": { "name": "Brownian-Motion-99" },
+  "repository": "https://github.com/Brownian-Motion-99/grill-spec",
+  "license": "MIT"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "grill-spec",
+  "owner": { "name": "Brownian-Motion-99" },
+  "plugins": [
+    {
+      "name": "grill-spec",
+      "source": "./",
+      "description": "做新功能之前，用心智模型的六層一題一題拷問你，先答再看推薦，最後寫成規格文件。"
+    }
+  ]
+}
