@@ -15,8 +15,6 @@
 2. **從固定的六層心智模型出題**，題庫在 `skills/grill-spec/layers.md`。
 3. **只產出規格，不寫程式**。
 
----
-
 ## 安裝
 
 ### 1. 用 plugin 安裝（推薦）
@@ -41,8 +39,6 @@ claude plugin install grill-spec@grill-spec
 
 把 `skills/grill-spec` 整個資料夾複製到 `~/.claude/skills/grill-spec`（所有專案都能用），或專案裡的 `.claude/skills/grill-spec`（只有這個專案能用）。
 
----
-
 ## 規格文件
 
 grill-spec 的用法是**第一輪規格寫好之後**收斂規格或加入新功能，出題、agent 的推薦會依賴規格文件，拷問的結論也會寫回規格文件。
@@ -60,8 +56,6 @@ grill-spec 的用法是**第一輪規格寫好之後**收斂規格或加入新�
 
 **規格文件的定義**：放在 `CLAUDE.md` 提到的位置、`docs/` 底下的 PLAN、SPEC、DESIGN、ARCHITECTURE，或 README，而且內容真的在描述這個專案要做什麼。空的、只有標題，或只寫安裝和執行方式的 README 不算。規格放在其他位置的話，在 `.claude/grill-spec.md` 寫明路徑就好。
 
----
-
 ## 啟動
 
 這個 skill 只在開發者主動呼叫時才會執行。
@@ -78,8 +72,6 @@ grill-spec 的用法是**第一輪規格寫好之後**收斂規格或加入新�
 ```
 
 沒寫的話，第一題會問：「這個功能做完，使用者會看到什麼？」
-
----
 
 ## 一次拷問的流程
 
