@@ -15,8 +15,6 @@ Inspired by Matt Pocock's [grill-me](https://github.com/mattpocock/skills), with
 2. **Questions come from a fixed six-layer mental model.** The question bank is in `skills/grill-spec/layers.md`.
 3. **It produces a spec, not code.**
 
----
-
 ## Installation
 
 ### 1. Install as a plugin (recommended)
@@ -41,8 +39,6 @@ After installing, restart Claude Code or run `/reload-plugins`.
 
 Copy the whole `skills/grill-spec` folder to `~/.claude/skills/grill-spec` (available in every project), or to `.claude/skills/grill-spec` inside a project (available in that project only).
 
----
-
 ## Spec document
 
 grill-spec is meant for use **after the first round of the spec is written**, to tighten the spec or add new features. Its questions and the agent's recommendations rely on the spec document, and the conclusions are written back to it.
@@ -60,8 +56,6 @@ A first-round spec should cover at least:
 
 **What counts as a spec document**: a file at a location mentioned in `CLAUDE.md`, a PLAN, SPEC, DESIGN or ARCHITECTURE file under `docs/`, or the README, as long as it actually describes what the project is meant to do. An empty README, one with only headings, or one that only covers installation and running doesn't count. If your spec lives elsewhere, put its path in `.claude/grill-spec.md`.
 
----
-
 ## Starting
 
 The skill only runs when the developer invokes it.
@@ -78,8 +72,6 @@ You can describe the feature right after the command, for example:
 ```
 
 If you don't, the first question will be: "When this feature is done, what will users see?"
-
----
 
 ## How a session works
 
